@@ -2,6 +2,8 @@
 
 Two data science tasks from the Datavidia 11.0 competition: classifying shipment problems from relational logistics data, and naming the type of disaster from aerial photo pairs without any training labels.
 
+Team project.
+
 | Task | Problem | Data | Method |
 |---|---|---|---|
 | [1. Shipment status](#task-1-shipment-status) | 7-class classification, macro F1 | 1.24 million training shipments across 9 tables | Feature engineering, XGBoost, CatBoost, MLP |
