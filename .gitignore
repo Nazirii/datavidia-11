@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# competition data, features and weights stay out of git
+data/
+artifacts/
+cache/
+models/
+logs/
+submissions/
+*.csv
+*.parquet
+*.npz
+*.pt
+*.ubj
+*.cbm
+kaggle.json
